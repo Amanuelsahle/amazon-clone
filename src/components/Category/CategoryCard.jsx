@@ -12,7 +12,6 @@ function CategoryCard({ data }) {
         </span>
 
         <img src={data.image} alt={data.title} />
-
         <p>Shop Now</p>
       </Link>
     </div>
